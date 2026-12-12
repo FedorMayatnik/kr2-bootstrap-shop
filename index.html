@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<body> 
+<body class="bg-light"> 
     <header>
         <link rel="stylesheet" href="css/custom.css">
         <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -8,42 +8,64 @@
             Товар и точка
         </title>
         <div class="container mt-4"> 
-            <section class="hero p-5 text-white fs-1 fw-bold mb-3">
+            <section class="box hero p-5 text-white fs-1 fw-bold mb-3">
                 Товар и точка
-                <p class="hero-subtitle fs-2">магазин отечественных товаров</p>
+                <p class="fs-2">магазин отечественных товаров</p>
             </section>
         </div> 
-        <nav class="p-5 rounded-4 text-white fs-4 fw-bold mb-3" style="background-color: #f1ddaf";>
-            Навигация
-            <ul class="nav-list">
-                <li><a href="index.html" class="">Главная</a></li>
-                <li><a href="catalog.html" class="">Каталог</a></li>
-                <li><a href="product.html" class="">Товар</a></li>
-                <li><a href="order.html" class="">Оформить заказ</a></li>
-                <li><a href="contacts.html" class="">Контакты</a></li>
-            </ul>
-        </nav>
+        <div class="container mt-4"> 
+            <nav class="box p-5 rounded-4 text-white fs-4 fw-bold mb-3" style="background-color: #f1ddaf";>
+                Навигация
+                <ul class="nav-list">
+                    <li><a href="index.html" class="">Главная</a></li>
+                    <li><a href="catalog.html" class="">Каталог</a></li>
+                    <li><a href="product.html" class="">Товар</a></li>
+                    <li><a href="order.html" class="">Оформить заказ</a></li>
+                    <li><a href="contacts.html" class="">Контакты</a></li>
+                </ul>
+            </nav>
+        </div> 
     </header> 
     <main> 
-        <section class="">
+        <div class="container">
+        <section class="box p-5 rounded-4 text-black fs-4 mb-3" style="background-color: #f1ddaf">
             <h1>Наши преимущества</h1>
             <p><strong>Только отечественные бренды</strong> — отбираем лучшие товары от проверенных российских производителей.</p>
             <p><strong>Честные цены без посредников</strong> — работаем напрямую с фабриками и локальными мастерскими.</p>
             <p><strong>Бережная доставка на дом</strong> — надёжно упакуем каждый заказ и быстро привезём прямо до двери.</p>
             <p><strong>Контроль качества</strong> — трепетно относимся к каждой позиции и проверяем товар перед отправкой.</p>
         </section>
+        </div>
     </main> 
-    <footer> 
-        <article class="popular_products_box box">Популярные продукты</article>
-        <section class="popular_products">
-            <article class="product_card box">
-                <img src="images/popular_1.jpg" class="product_card_img">
-                <p>Пианино деревянное</p>
-            </article>
-            <article class="product_card box">
-                <img src="images/popular_2.jpg" class="product_card_img">
-                <p>Пианино чёрное</p>
-            </article>
-        </section>
+    <footer>
+        <div class="container mb-4">
+            <div class="row g-4 fs-4">
+                <article class="text-center">Популярные продукты</article>
+                <div class="col-4">
+                    <div class="card h-100">
+                        <img src="images/popular_1.jpg" style="height: 300px;" class="object-fit-cover">
+                        <div class="card-body">
+                        <p>Пианино деревянное</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card h-100">
+                        <img src="images/popular_2.jpg" style="height: 300px;" class="object-fit-cover">
+                        <div class="card-body">
+                        <p>Пианино чёрное</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card h-100">
+                        <img src="images/royale_2.webp" style="height: 300px;" class="object-fit-cover">
+                        <div class="card-body">
+                        <p>Рояль белый</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </footer> 
 </body> 

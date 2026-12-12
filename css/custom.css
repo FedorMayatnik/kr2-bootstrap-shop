@@ -2,9 +2,13 @@
     --br: 40px;
 }
 
+.box {
+    border-radius: var(--br);
+}
+
 .hero {
     background-image: url("../images/image.png");
     background-size: cover;
     text-align: center;
-    border-radius: var(--br);
+    height: 400px;
 }
