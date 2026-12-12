@@ -1,17 +1,48 @@
+<!DOCTYPE html>; 
 <body> 
-    <header> 
-        <link 
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/boot
-        strap.min.css" rel="stylesheet"> 
+    <header>
         <link rel="stylesheet" href="css/custom.css">
-        <nav> 
-        <!-- Навигация --> 
+        <title></title>
+        <section class="hat box">
+            Товар и точка
+        </section>
+        <nav class="box"> 
+            Навигация
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav_link">Главная</a></li>
+                <li><a href="catalog.html" class="nav_link">Каталог</a></li>
+                <li><a href="product.html" class="nav_link">Товар</a></li>
+                <li><a href="order.html" class="nav_link active">Оформить заказ</a></li>
+                <li><a href="contacts.html" class="nav_link">Контакты</a></li>
+            </ul>
         </nav> 
     </header> 
     <main> 
-    <!-- Уникальное содержимое страницы --> 
+        <section class="order_box">
+            <h2>Оформление заказа</h2>
+            <article class="form_group">
+            <label for="client_name">Ваше имя:</label>
+            <input id="client_name" placeholder="Введите имя">
+            </article>
+            
+            <article class="form_group">
+            <label for="client_phone">Телефон:</label>
+            <input id="client_phone" placeholder="+7 (___) ___-__-__">
+            </article>
+            
+            <article class="form_group">
+            <label for="product_select">Выберите товар:</label>
+            <select id="product_select">
+                <option value="product_1">Пианино деревянное</option>
+                <option value="product_2">Пианино чёрное</option>
+                <option value="product_3">Рояль чёрный</option>
+            </select>
+            </article>
+            
+            <button class="submit_btn">Подтвердить заказ</button>
+        </section>
     </main> 
     <footer> 
-    <!-- Подвал --> 
+        <!-- Подвал --> 
     </footer> 
 </body> 
