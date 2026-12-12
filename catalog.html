@@ -4,77 +4,106 @@
         <link rel="stylesheet" href="css/custom.css">
         <link href="css/bootstrap.min.css" rel="stylesheet">
         <script src="js/bootstrap.bundle.min.js"></script>
-        <title>Каталог товаров</title>
-        <section class="hat box">
-            Товар и точка
-        </section>
-        <nav class="box p-5 rounded-4 text-white fs-4 fw-bold mb-3" style="background-color: #f1ddaf";>
-            Навигация
-            <ul class="nav-list">
-                <li><a href="index.html" class="nav_link">Главная</a></li>
-                <li><a href="catalog.html" class="nav_link active">Каталог</a></li>
-                <li><a href="product.html" class="nav_link">Товар</a></li>
-                <li><a href="order.html" class="nav_link">Оформить заказ</a></li>
-                <li><a href="contacts.html" class="nav_link">Контакты</a></li>
-            </ul>
-        </nav> 
+        <div class="container p-3 fs-1 text-center">
+            <section class="box shadow-sm text-white" style="background-color: #4918C1">
+                <p>Товар и точка</p>
+                <p class="fs-3">Каталог товаров</p>
+            </section>
+        </div>
+        <div class="container mb-3"> 
+            <nav class="box p-5 shadow-sm text-white fs-4 fw-bold" style="background-color: #f1ddaf";>
+                Навигация
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav_link">Главная</a></li>
+                    <li><a href="catalog.html" class="nav_link active">Каталог</a></li>
+                    <li><a href="product.html" class="nav_link">Товар</a></li>
+                    <li><a href="order.html" class="nav_link">Оформить заказ</a></li>
+                    <li><a href="contacts.html" class="nav_link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div> 
     </header> 
     <main> 
-        <aside class="filters-sidebar box">
-            <h1 class="filters-title">Фильтры</h1>
+        <div class="container mt-5 card border shadow-sm rounded-4 mb-5 w-50">
+            <h1 class="text-center">Фильтры</h1>
             
-            <section class="filter-group">
-            <h3>Тип инструмента</h3>
-            <label><input type="checkbox" checked> Рояли</label>
-            <label><input type="checkbox"> Пианино</label>
-            <label><input type="checkbox"> Цифровые фортепиано</label>
+            <section class="mb-3">
+            <h4 class="fs-5 fw-semibold mb-3">Тип инструмента</h4>
+            <label class="form-check-label"><input type="checkbox" class="form-check" checked> Рояли</label>
+            <label class="form-check-label"><input type="checkbox" class="form-check"> Пианино</label>
+            <label class="form-check-label"><input type="checkbox" class="form-check"> Цифровые фортепиано</label>
             </section>
             
-            <section class="filter-group">
-            <h3>Цвет</h3>
-            <label><input type="checkbox" checked> Чёрный</label>
-            <label><input type="checkbox"> Белый</label>
-            <label><input type="checkbox"> Дерево</label>
+            <section class="mb-3">
+            <h4 class="fs-5 fw-semibold mb-3">Цвет</h4>
+            <label class="form-check-label"><input type="checkbox" class="form-check" checked> Чёрный</label>
+            <label class="form-check-label"><input type="checkbox" class="form-check"> Белый</label>
+            <label class="form-check-label"><input type="checkbox" class="form-check"> Дерево</label>
             </section>
 
-            <section class="filter-group">
-            <h3>Цена, ₽</h3>
-            <section class="price-inputs">
+            <section class="mb-3">
+            <h4 class="fs-5 fw-semibold mb-3">Цена, ₽</h4>
+            <section class="form-control">
                 <input type="number" placeholder="от 100к">
                 <input type="number" placeholder="до 5млн">
             </section>
             </section>
 
-            <button class="filter-btn-apply">Применить</button>
-        </aside>
-        <section class="catalog">
-            <article class="product_card box">
-                <img src="images/popular_1.jpg" class="product_card_img">
-                <p>Пианино деревянное</p>
-                <p>250 тыс. рублей</p>
-            </article>
-            <article class="product_card box">
-                <img src="images/popular_2.jpg" class="product_card_img">
-                <p>Пианино чёрное</p>
-                <p>500 тыс. рублей</p>
-            </article>
-            <article class="product_card box">
-                <img src="images/royale_1.jpg" class="product_card_img">
-                <p>Рояль чёрный</p>
-                <p>1 млн. рублей</p>
-            </article>
+            <button class="mb-3 btn btn-primary w-10">Применить</button>
+        </div>
+        <section class="container md-3 mt-3">
+            <div class="row g-4">
 
-            <article class="product_card box">
-            <img src="images/royale_2.webp" class="product_card_img">
-            <p>Акустический рояль Grace</p>
-            <p>1,9 млн. рублей</p>
-            </article>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 ">
+                    <img src="images/popular_1.jpg" style="height: 300px;" class="card-img-top object-fit-cover" alt="Пианино деревянное">
+                    <div class="card-body">
+                        <h5 class="card-title">Пианино деревянное</h5>
+                    </div>
+                    </div>
+                </div>
 
-            <article class="product_card box">
-            <img src="images/sintez.jpg" class="product_card_img">
-            <p>Синтезатор оранжевый</p>
-            <p>6 390 р.</p>
-            </article>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100">
+                    <img src="images/popular_2.jpg" style="height: 300px;" class="card-img-top object-fit-cover" alt="Пианино чёрное">
+                    <div class="card-body">
+                        <h5 class="card-title">Пианино чёрное</h5>
+                        <p class="card-text text-muted">500 тыс. рублей</p>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100">
+                    <img src="images/royale_1.jpg" style="height: 300px;" class="card-img-top object-fit-cover" alt="Рояль чёрный">
+                    <div class="card-body">
+                        <h5 class="card-title">Рояль чёрный</h5>
+                        <p class="card-text text-muted">1 млн. рублей</p>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100">
+                    <img src="images/royale_2.webp" style="height: 300px;" class="card-img-top object-fit-cover" alt="Акустический рояль Grace">
+                    <div class="card-body">
+                        <h5 class="card-title">Акустический рояль Grace</h5>
+                        <p class="card-text text-muted">1,9 млн. рублей</p>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100">
+                    <img src="images/sintez.jpg" style="height: 300px;" class="card-img-top object-fit-cover" alt="Синтезатор оранжевый">
+                    <div class="card-body">
+                        <h5 class="card-title">Синтезатор оранжевый</h5>
+                        <p class="card-text text-muted">6 390 ₽</p>
+                    </div>
+                    </div>
+                </div>
+
+            </div>
         </section>
     </main> 
     <footer> 
