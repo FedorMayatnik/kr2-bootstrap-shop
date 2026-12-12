@@ -2,36 +2,47 @@
 <body> 
     <header> 
         <link rel="stylesheet" href="css/custom.css">
-        <title></title>
-        <section class="hat box">
-            Товар и точка
-        </section>
-        <nav class="box p-5 rounded-4 text-white fs-4 fw-bold mb-3" style="background-color: #f1ddaf";>
-            Навигация
-            <ul class="nav-list">
-                <li><a href="index.html" class="nav_link">Главная</a></li>
-                <li><a href="catalog.html" class="nav_link">Каталог</a></li>
-                <li><a href="product.html" class="nav_link active">Товар</a></li>
-                <li><a href="order.html" class="nav_link">Оформить заказ</a></li>
-                <li><a href="contacts.html" class="nav_link">Контакты</a></li>
-            </ul>
-        </nav> 
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+        <script src="js/bootstrap.bundle.min.js"></script>
+
+        <div class="container p-3 fs-1 fw-bold text-center">
+            <section class="box text-white p-3" style="background-color: #4918C1">
+                <p>Товар и точка</p>
+                <p class="fs-3">Карточка продукта</p>
+            </section>
+        </div>
+        <div class="container mb-3"> 
+            <nav class="box p-5 text-white fs-4 fw-bold" style="background-color: #f1ddaf";>
+                Навигация
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav_link">Главная</a></li>
+                    <li><a href="catalog.html" class="nav_link">Каталог</a></li>
+                    <li><a href="product.html" class="nav_link active">Товар</a></li>
+                    <li><a href="order.html" class="nav_link">Оформить заказ</a></li>
+                    <li><a href="contacts.html" class="nav_link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div> 
     </header> 
-    <main class="box"> 
-        <img src="images/royale_1.jpg" class="product_img">
-        <article class="product_info">
-            <h1>Рояль чёрный</h1>
-            <h3>1,9 МЛН руб.</h3>
-            <p>
-                Профессиональный инструмент премиум-класса с глубоким, насыщенным звучанием и отзывчивой механикой. Идеально подходит как для концертных залов и музыкальных студий, так и для изысканных домашних интерьеров. Роскошное лаковое покрытие и фурнитура из чистой латуни подчеркивают статус и благородство классического дизайна.
-            </p>
-             <ul class="product_specs">
-                <li><strong>Цвет:</strong> Чёрный глянец</li>
-                <li><strong>Размер:</strong> 178 × 150 см</li>
-                <li><strong>Дека:</strong> Цельная ель</li>
-            </ul>
-            <button class="product_btn">Оставить заявку</button>
-        </article>
+    <main> 
+        <div class="container md-3">
+            <div class="card p-5">
+                <img src="images/royale_1.jpg" style="height: 300px; object-fit: cover;">
+                <div class="card-body p-4">
+      
+                    <h2 class="fs-4 fw-bold mb-1">Рояль чёрный</h2>
+                    <h3 class="fs-5 text-dark mb-3">1,9 млн. руб.</h3>
+                        Профессиональный инструмент премиум-класса с глубоким, насыщенным звучанием и отзывчивой механикой. Идеально подходит как для концертных залов и музыкальных студий, так и для изысканных домашних интерьеров. Роскошное лаковое покрытие и фурнитура из чистой латуни подчеркивают статус и благородство классического дизайна.
+                    </p>
+                    <ul class="">
+                        <li><strong>Цвет:</strong> Чёрный глянец</li>
+                        <li><strong>Размер:</strong> 178 × 150 см</li>
+                        <li><strong>Дека:</strong> Цельная ель</li>
+                    </ul>
+                    <button class="mb-3 btn btn-primary w-10">Оставить заявку</button>
+                </div>
+            </div>
+        </div>
     </main> 
     <footer> 
         <!-- Подвал --> 
