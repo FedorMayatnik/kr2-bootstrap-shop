@@ -17,7 +17,6 @@
                 <ul class="nav-list list-unstyled">
                     <li><a href="index.html" class="nav_link">Главная</a></li>
                     <li><a href="catalog.html" class="nav_link active">Каталог</a></li>
-                    <li><a href="product.html" class="nav_link">Товар</a></li>
                     <li><a href="order.html" class="nav_link">Оформить заказ</a></li>
                     <li><a href="contacts.html" class="nav_link">Контакты</a></li>
                 </ul>
@@ -25,89 +24,306 @@
         </div> 
     </header> 
     <main> 
-        <div class="container mt-5 card border shadow-sm rounded-4 mb-5 w-50">
-            <h1 class="text-center">Фильтры</h1>
-            
-            <section class="mb-3">
-            <h4 class="fs-5 fw-semibold mb-3">Тип инструмента</h4>
-            <label class="form-check-label"><input type="checkbox" class="form-check" checked> Рояли</label>
-            <label class="form-check-label"><input type="checkbox" class="form-check"> Пианино</label>
-            <label class="form-check-label"><input type="checkbox" class="form-check"> Цифровые фортепиано</label>
+        <div class="container mb-3">
+        <section class="row">
+            <section class="container mt-3 col-4">
+                <div class="card border shadow-sm rounded-4 sticky-top">
+                    <h1 class="text-center">Фильтры</h1>
+                    
+                    <section class="mb-3">
+                    <h4 class="fs-5 fw-semibold mb-3">Тип инструмента</h4>
+                    <label class="form-check-label"><input type="checkbox" class="form-check" checked> Рояли</label>
+                    <label class="form-check-label"><input type="checkbox" class="form-check"> Пианино</label>
+                    <label class="form-check-label"><input type="checkbox" class="form-check"> Цифровые фортепиано</label>
+                    </section>
+                    
+                    <section class="mb-3">
+                    <h4 class="fs-5 fw-semibold mb-3">Цвет</h4>
+                    <label class="form-check-label"><input type="checkbox" class="form-check" checked> Чёрный</label>
+                    <label class="form-check-label"><input type="checkbox" class="form-check"> Белый</label>
+                    <label class="form-check-label"><input type="checkbox" class="form-check"> Дерево</label>
+                    </section>
+
+                    <section class="mb-3">
+                    <h4 class="fs-5 fw-semibold mb-3">Цена, ₽</h4>
+                    <section class="form-control">
+                        <input type="number" placeholder="от 100к">
+                        <input type="number" placeholder="до 5млн">
+                    </section>
+                    </section>
+
+                    <button class="mb-3 btn btn-primary w-10">Применить</button>
+                </div>
             </section>
-            
-            <section class="mb-3">
-            <h4 class="fs-5 fw-semibold mb-3">Цвет</h4>
-            <label class="form-check-label"><input type="checkbox" class="form-check" checked> Чёрный</label>
-            <label class="form-check-label"><input type="checkbox" class="form-check"> Белый</label>
-            <label class="form-check-label"><input type="checkbox" class="form-check"> Дерево</label>
+            <section class="container md-3 mt-3 col-8">
+                <div class="row g-4">
+
+                    <div class="col-12 col-md-6 col-lg-6">
+                        <div class="card h-100 ">
+                        <img src="images/popular_1.jpg" style="height: 200px; object-fit: cover;" class="card-img-top" alt="Пианино деревянное">
+                        <div class="card-body">
+                            <h5 class="card-title">Пианино деревянное</h5>
+                            <p class="card-text text-muted">1,9 млн. рублей</p>
+                            <button type="button" class="btn btn-outline-dark" 
+                                    data-bs-toggle="modal" 
+                                    data-bs-target="#woodenPiano">
+                            Подробнее
+                            </button>
+                        </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-6">
+                        <div class="card h-100">
+                        <img src="images/popular_2.jpg" style="height: 200px;object-fit: cover;" class="card-img-top object-fit-cover" alt="Пианино чёрное">
+                        <div class="card-body">
+                            <h5 class="card-title">Пианино чёрное</h5>
+                            <p class="card-text text-muted">500 тыс. рублей</p>
+                            <button type="button" class="btn btn-outline-dark" 
+                                    data-bs-toggle="modal" 
+                                    data-bs-target="#blackPiano">
+                            Подробнее
+                            </button>
+                        </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-6">
+                        <div class="card h-100">
+                        <img src="images/royale_1.jpg" style="height: 200px; object-fit: cover;" class="card-img-top object-fit-cover" alt="Рояль чёрный">
+                        <div class="card-body">
+                            <h5 class="card-title">Рояль чёрный</h5>
+                            <p class="card-text text-muted">1 млн. рублей</p>
+                            <button type="button" class="btn btn-outline-dark" 
+                                    data-bs-toggle="modal" 
+                                    data-bs-target="#blackRoyale">
+                            Подробнее
+                            </button>
+                        </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-6">
+                        <div class="card h-100">
+                        <img src="images/royale_2.webp" style="height: 200px; object-fit: cover;" class="card-img-top object-fit-cover" alt="Акустический рояль Grace">
+                        <div class="card-body">
+                            <h5 class="card-title">Акустический рояль Grace</h5>
+                            <p class="card-text text-muted">1,9 млн. рублей</p>
+                            <button type="button" class="btn btn-outline-dark" 
+                                    data-bs-toggle="modal" 
+                                    data-bs-target="#whiteRoyale">
+                            Подробнее
+                            </button>
+                        </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-6">
+                        <div class="card h-100">
+                        <img src="images/sintez.jpg" style="height: 200px; object-fit: cover;" class="card-img-top object-fit-cover" alt="Синтезатор оранжевый">
+                        <div class="card-body">
+                            <h5 class="card-title">Синтезатор оранжевый</h5>
+                            <p class="card-text text-muted">6 390 ₽</p>
+                            <button type="button" class="btn btn-outline-dark" 
+                                    data-bs-toggle="modal" 
+                                    data-bs-target="#synth">
+                            Подробнее
+                            </button>
+                        </div>
+                        </div>
+                    </div>
+
+                </div>
             </section>
-
-            <section class="mb-3">
-            <h4 class="fs-5 fw-semibold mb-3">Цена, ₽</h4>
-            <section class="form-control">
-                <input type="number" placeholder="от 100к">
-                <input type="number" placeholder="до 5млн">
-            </section>
-            </section>
-
-            <button class="mb-3 btn btn-primary w-10">Применить</button>
-        </div>
-        <section class="container md-3 mt-3">
-            <div class="row g-4">
-
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="card h-100 ">
-                    <img src="images/popular_1.jpg" style="height: 300px;" class="card-img-top object-fit-cover" alt="Пианино деревянное">
-                    <div class="card-body">
-                        <h5 class="card-title">Пианино деревянное</h5>
-                    </div>
-                    </div>
-                </div>
-
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="card h-100">
-                    <img src="images/popular_2.jpg" style="height: 300px;" class="card-img-top object-fit-cover" alt="Пианино чёрное">
-                    <div class="card-body">
-                        <h5 class="card-title">Пианино чёрное</h5>
-                        <p class="card-text text-muted">500 тыс. рублей</p>
-                    </div>
-                    </div>
-                </div>
-
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="card h-100">
-                    <img src="images/royale_1.jpg" style="height: 300px;" class="card-img-top object-fit-cover" alt="Рояль чёрный">
-                    <div class="card-body">
-                        <h5 class="card-title">Рояль чёрный</h5>
-                        <p class="card-text text-muted">1 млн. рублей</p>
-                    </div>
-                    </div>
-                </div>
-
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="card h-100">
-                    <img src="images/royale_2.webp" style="height: 300px;" class="card-img-top object-fit-cover" alt="Акустический рояль Grace">
-                    <div class="card-body">
-                        <h5 class="card-title">Акустический рояль Grace</h5>
-                        <p class="card-text text-muted">1,9 млн. рублей</p>
-                    </div>
-                    </div>
-                </div>
-
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="card h-100">
-                    <img src="images/sintez.jpg" style="height: 300px;" class="card-img-top object-fit-cover" alt="Синтезатор оранжевый">
-                    <div class="card-body">
-                        <h5 class="card-title">Синтезатор оранжевый</h5>
-                        <p class="card-text text-muted">6 390 ₽</p>
-                    </div>
-                    </div>
-                </div>
-
-            </div>
         </section>
+        </div>
     </main> 
     <footer> 
         <a class="btn btn-primary scroll_button rounded-circle" href="#top">^</a>
     </footer> 
+
+    <!--МОДАЛКИ-->
+    <!--МОДАЛКИ-->
+    <!--МОДАЛКИ-->
+    <!--МОДАЛКИ-->
+
+    <div class="modal fade" id="woodenPiano" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content rounded-4">
+        
+        <div class="modal-header">
+            <h5 class="modal-title fs-4 fw-bold">Деревянный рояль</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body p-4">
+            <div class="row">
+            <div class="col-md-6 mb-3">
+                <img src="images/popular_1.jpg" class="img-fluid rounded-3 shadow-sm w-100" style="max-height: 350px; object-fit: cover;" alt="Рояль чёрный">
+            </div>
+
+            <div class="col-md-6">
+                <h3 class="fs-3 fw-bold mb-3">1,9 млн. руб.</h3>
+                <p class="text-secondary mb-4">
+                Эксклюзивный винтажный инструмент с богатой историей и теплым, бархатистым звучанием. Корпус из массива ценных пород дерева не только радует глаз благородной текстурой, но и обеспечивает превосходную акустику. Идеальный выбор для ценителей классики и коллекционеров.
+                </p>
+                <ul class="list-unstyled mb-0">
+                <li class="mb-2"><strong class="text-dark">Размер:</strong> 178 × 150 см</li>
+                <li class="mb-2"><strong class="text-dark">Дека:</strong> Цельная ель</li>
+                </ul>
+            </div>
+            </div>
+        </div>
+
+        <div class="modal-footer bg-light rounded-bottom-4">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Закрыть</button>
+            <button type="button" class="btn btn-primary px-4">Добавить в корзину</button>
+        </div>
+
+        </div>
+    </div>
+    </div>
+
+    <div class="modal fade" id="blackPiano" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content rounded-4">
+        <div class="modal-header">
+            <h5 class="modal-title fs-4 fw-bold">Пианино чёрное</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-4">
+            <div class="row">
+            <div class="col-md-6 mb-3">
+                <img src="images/popular_2.jpg" class="img-fluid rounded-3 shadow-sm w-100" style="max-height: 350px; object-fit: cover;" alt="Пианино чёрное">
+            </div>
+            <div class="col-md-6">
+                <h3 class="fs-3 fw-bold mb-3">500 тыс. руб.</h3>
+                <p class="text-secondary mb-4">
+                Классическое акустическое пианино с ярким и чистым звуком. Отличный выбор для домашнего музицирования и обучения. Компактные размеры позволяют удобно разместить инструмент даже в небольшой комнате.
+                </p>
+                <ul class="list-unstyled mb-0">
+                <li class="mb-2"><strong class="text-dark">Цвет:</strong> Чёрный глянец</li>
+                <li class="mb-2"><strong class="text-dark">Размер:</strong> 150 × 60 см</li>
+                <li class="mb-2"><strong class="text-dark">Дека:</strong> Многослойная ель</li>
+                </ul>
+            </div>
+            </div>
+        </div>
+        <div class="modal-footer bg-light rounded-bottom-4">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Закрыть</button>
+            <button type="button" class="btn btn-primary px-4">Добавить в корзину</button>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <div class="modal fade" id="whiteRoyale" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content rounded-4">
+        <div class="modal-header">
+            <h5 class="modal-title fs-4 fw-bold">Рояль белый</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-4">
+            <div class="row">
+            <div class="col-md-6 mb-3">
+                <img src="images/royale_2.webp" class="img-fluid rounded-3 shadow-sm w-100" style="max-height: 350px; object-fit: cover;" alt="Рояль белый">
+            </div>
+            <div class="col-md-6">
+                <h3 class="fs-3 fw-bold mb-3">1,9 млн. руб.</h3>
+                <p class="text-secondary mb-4">
+                Элегантный белый рояль, который станет жемчужиной любого интерьера. Обладает мощным, насыщенным звуком и превосходной механикой. Идеально подходит для концертных залов и ценителей прекрасного.
+                </p>
+                <ul class="list-unstyled mb-0">
+                <li class="mb-2"><strong class="text-dark">Цвет:</strong> Белый глянец</li>
+                <li class="mb-2"><strong class="text-dark">Размер:</strong> 178 × 150 см</li>
+                <li class="mb-2"><strong class="text-dark">Дека:</strong> Цельная ель</li>
+                </ul>
+            </div>
+            </div>
+        </div>
+        <div class="modal-footer bg-light rounded-bottom-4">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Закрыть</button>
+            <button type="button" class="btn btn-primary px-4">Добавить в корзину</button>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <div class="modal fade" id="blackRoyale" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content rounded-4">
+        
+        <div class="modal-header">
+            <h5 class="modal-title fs-4 fw-bold">Рояль чёрный</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body p-4">
+            <div class="row">
+            <div class="col-md-6 mb-3">
+                <img src="images/royale_1.jpg" class="img-fluid rounded-3 shadow-sm w-100" style="max-height: 350px; object-fit: cover;" alt="Рояль чёрный">
+            </div>
+
+            <div class="col-md-6">
+                <h3 class="fs-3 fw-bold mb-3">1 млн. рублей</h3>
+                <p class="text-secondary mb-4">
+                Роскошный концертный рояль с глубоким, объемным звучанием и идеально отзывчивой механикой. Безупречный выбор для профессиональных пианистов и ценителей классического звука. Отличается элегантным дизайном, кристально чистым звуком и долговечностью сборки.
+                </p>
+                <ul class="list-unstyled mb-0">
+                <li class="mb-2"><strong class="text-dark">Цвет:</strong> Чёрный глянец</li>
+                <li class="mb-2"><strong class="text-dark">Размер:</strong> 178 × 150 см</li>
+                <li class="mb-2"><strong class="text-dark">Дека:</strong> Цельная ель</li>
+                </ul>
+            </div>
+            </div>
+        </div>
+
+        <div class="modal-footer bg-light rounded-bottom-4">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Закрыть</button>
+            <button type="button" class="btn btn-primary px-4">Добавить в корзину</button>
+        </div>
+
+        </div>
+    </div>
+    </div>
+
+    <div class="modal fade" id="synth" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content rounded-4">
+        
+        <div class="modal-header">
+            <h5 class="modal-title fs-4 fw-bold">Синтезатор оранжевый</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body p-4">
+            <div class="row">
+            <div class="col-md-6 mb-3">
+                <img src="images/sintez.jpg" class="img-fluid rounded-3 shadow-sm w-100" style="max-height: 350px; object-fit: contain;" alt="Синтезатор оранжевый">
+            </div>
+
+            <div class="col-md-6">
+                <h3 class="fs-3 fw-bold mb-3">6 390 ₽</h3>
+                <p class="text-secondary mb-4">
+                Компактный цифровой синтезатор для начинающих и опытных музыкантов. Включает в себя 61 клавишу, встроенные тембры и ритмы, а также режим обучения. Идеально подходит для создания музыки дома или в студии.
+                </p>
+                <ul class="list-unstyled mb-0">
+                <li class="mb-2"><strong class="text-dark">Цвет:</strong> Оранжевый</li>
+                <li class="mb-2"><strong class="text-dark">Клавиши:</strong> 61</li>
+                <li class="mb-2"><strong class="text-dark">Питание:</strong> От сети или батареек</li>
+                </ul>
+            </div>
+            </div>
+        </div>
+
+        <div class="modal-footer bg-light rounded-bottom-4">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Закрыть</button>
+            <button type="button" class="btn btn-primary px-4">Добавить в корзину</button>
+        </div>
+
+        </div>
+    </div>
+    </div>
+
 </body> 
