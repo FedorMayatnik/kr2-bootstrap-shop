@@ -18,9 +18,21 @@
     text-decoration: none;
     font-weight: 500;
     transition: color 0.2s;
+    transition: font-size 0.3s ease;
 }
 
-.active{
+.nav_link:active {
+    font-size: larger;
+}
+
+.nav_link:focus-visible{
+    border: 2px solid #8f8f8f; 
+      outline: 2px solid antiquewhite; 
+      border-width: 3px;
+    border-radius: 10px;
+}
+
+.current{
     text-decoration: underline;
 }
 
