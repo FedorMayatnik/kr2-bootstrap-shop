@@ -23,3 +23,15 @@
 .active{
     text-decoration: underline;
 }
+
+.nav-list{
+    display: flex;
+    justify-content: center;
+    gap: 4%;
+}
+
+.scroll_button {
+    position: fixed;
+    bottom: 30px; 
+    right: 30px
+}
