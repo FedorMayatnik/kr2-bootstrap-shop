@@ -10,11 +10,11 @@
     background-image: url("../images/image.png");
     background-size: cover;
     text-align: center;
-    height: 400px;
+    height: 200px;
 }
 
 .nav_link {
-    color: #5f5e5e;
+    color: #ffffff;
     text-decoration: none;
     font-weight: 500;
     transition: color 0.2s;
@@ -25,10 +25,13 @@
     font-size: larger;
 }
 
+.nav_link:hover {
+    color:rgb(182, 153, 115);
+}
+
 .nav_link:focus-visible{
-    border: 2px solid #8f8f8f; 
-      outline: 2px solid antiquewhite; 
-      border-width: 3px;
+    outline: 2px solid antiquewhite; 
+    border-width: 3px;
     border-radius: 10px;
 }
 
@@ -46,4 +49,9 @@
     position: fixed;
     bottom: 30px; 
     right: 30px
+}
+
+.product-card__image--fit {
+    height: 200px; 
+    object-fit: cover;
 }

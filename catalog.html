@@ -5,19 +5,11 @@
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/main.js" defer></script>
 </head>
-<body> 
-    <header> 
-        <div class="container p-3 fs-1 fw-bold text-center">
-            <section class="p-3 box shadow-sm text-white" style="background-color: #4918C1">
-                <p>Товар и точка</p>
-                <p class="fs-3">Каталог товаров</p>
-            </section>
-        </div>
-    </header> 
+<body>
     <main> 
         <div class="container mb-3 sticky-top"> 
-            <nav class="box p-5 shadow-sm text-white fs-4 fw-bold text-center" style="background-color: #f1ddaf";>
-                Навигация
+            <nav class="box p-3 shadow-sm fs-4 fw-bold text-center" style="background-color: #4918C1";>
+                <p class="text-white">Товар и точка</p>
                 <ul class="nav-list list-unstyled">
                     <li><a href="index.html" class="nav_link">Главная</a></li>
                     <li><a href="catalog.html" class="nav_link current">Каталог</a></li>
@@ -29,7 +21,7 @@
         <div class="container mb-3">
         <section class="row">
             <section class="container mt-3 col-4">
-                <div class="card border shadow-sm rounded-4 sticky-top" style="top:200px;">
+                <div class="card border shadow-sm rounded-4 sticky-top" style="top:225px;">
                     <h1 class="text-center">Фильтры</h1>
                     
                     <section class="mb-3">
@@ -62,7 +54,7 @@
 
                     <div class="col-12 col-md-6 col-lg-6">
                         <div class="card h-100 ">
-                        <img src="images/popular_1.jpg" style="height: 200px; object-fit: cover;" class="card-img-top" alt="Пианино деревянное">
+                        <img src="images/popular_1.jpg" class="card-img-top product-card__image--fit" alt="Пианино деревянное">
                         <div class="card-body">
                             <h5 class="card-title">Пианино деревянное</h5>
                             <p class="card-text text-muted">1,9 млн. рублей</p>
@@ -77,7 +69,7 @@
 
                     <div class="col-12 col-md-6 col-lg-6">
                         <div class="card h-100">
-                        <img src="images/popular_2.jpg" style="height: 200px;object-fit: cover;" class="card-img-top object-fit-cover" alt="Пианино чёрное">
+                        <img src="images/popular_2.jpg" class="card-img-top product-card__image--fit" alt="Пианино чёрное">
                         <div class="card-body">
                             <h5 class="card-title">Пианино чёрное</h5>
                             <p class="card-text text-muted">500 тыс. рублей</p>
@@ -92,7 +84,7 @@
 
                     <div class="col-12 col-md-6 col-lg-6">
                         <div class="card h-100">
-                        <img src="images/royale_1.jpg" style="height: 200px; object-fit: cover;" class="card-img-top object-fit-cover" alt="Рояль чёрный">
+                        <img src="images/royale_1.jpg" class="card-img-top product-card__image--fit" alt="Рояль чёрный">
                         <div class="card-body">
                             <h5 class="card-title">Рояль чёрный</h5>
                             <p class="card-text text-muted">1 млн. рублей</p>
@@ -107,7 +99,7 @@
 
                     <div class="col-12 col-md-6 col-lg-6">
                         <div class="card h-100">
-                        <img src="images/royale_2.webp" style="height: 200px; object-fit: cover;" class="card-img-top object-fit-cover" alt="Акустический рояль Grace">
+                        <img src="images/royale_2.webp" class="card-img-top product-card__image--fit" alt="Акустический рояль Grace">
                         <div class="card-body">
                             <h5 class="card-title">Акустический рояль Grace</h5>
                             <p class="card-text text-muted">1,9 млн. рублей</p>
@@ -122,7 +114,7 @@
 
                     <div class="col-12 col-md-6 col-lg-6">
                         <div class="card h-100">
-                        <img src="images/sintez.jpg" style="height: 200px; object-fit: cover;" class="card-img-top object-fit-cover" alt="Синтезатор оранжевый">
+                        <img src="images/sintez.jpg" class="card-img-top product-card__image--fit" alt="Синтезатор оранжевый">
                         <div class="card-body">
                             <h5 class="card-title">Синтезатор оранжевый</h5>
                             <p class="card-text text-muted">6 390 ₽</p>
@@ -134,6 +126,52 @@
                         </div>
                         </div>
                     </div>
+
+                    <div class="col-12 col-md-6 col-lg-6">
+                        <div class="card h-100">
+                            <img src="images/synth2.webp" class="card-img-top product-card__image--fit" alt="Синтезатор оранжевый">
+                            <div class="card-body">
+                                <h5 class="card-title">Синтезатор компании YAMAHA</h5>
+                                <p class="card-text text-muted">20 000 ₽</p>
+                                <button type="button" class="btn btn-outline-dark" 
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#synth2">
+                                Подробнее
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-6">
+                        <div class="card h-100">
+                            <img src="images/synth3.webp" class="card-img-top product-card__image--fit" alt="Синтезатор оранжевый">
+                            <div class="card-body">
+                                <h5 class="card-title">Синтезатор компании YAMAHA с подставкой для нотного стана</h5>
+                                <p class="card-text text-muted">21 000 ₽</p>
+                                <button type="button" class="btn btn-outline-dark" 
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#synth3">
+                                Подробнее
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-6">
+                        <div class="card h-100">
+                            <img src="images/synth4.webp" class="card-img-top product-card__image--fit" alt="Синтезатор оранжевый">
+                            <div class="card-body">
+                                <h5 class="card-title">Синтезатор компании CASIO</h5>
+                                <p class="card-text text-muted">30 000 ₽</p>
+                                <button type="button" class="btn btn-outline-dark" 
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#synth4">
+                                Подробнее
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
 
                 </div>
             </section>
@@ -167,7 +205,9 @@
             <div class="col-md-6">
                 <h3 class="fs-3 fw-bold mb-3">1,9 млн. руб.</h3>
                 <p class="text-secondary mb-4">
-                Эксклюзивный винтажный инструмент с богатой историей и теплым, бархатистым звучанием. Корпус из массива ценных пород дерева не только радует глаз благородной текстурой, но и обеспечивает превосходную акустику. Идеальный выбор для ценителей классики и коллекционеров.
+                Эксклюзивный винтажный инструмент с богатой историей и теплым, бархатистым звучанием.
+                 Корпус из массива ценных пород дерева не только радует глаз благородной текстурой,
+                  но и обеспечивает превосходную акустику. Идеальный выбор для ценителей классики и коллекционеров.
                 </p>
                 <ul class="list-unstyled mb-0">
                 <li class="mb-2"><strong class="text-dark">Размер:</strong> 178 × 150 см</li>
@@ -240,7 +280,9 @@
             <div class="col-md-6">
                 <h3 class="fs-3 fw-bold mb-3">1,9 млн. руб.</h3>
                 <p class="text-secondary mb-4">
-                Элегантный белый рояль, который станет жемчужиной любого интерьера. Обладает мощным, насыщенным звуком и превосходной механикой. Идеально подходит для концертных залов и ценителей прекрасного.
+                Элегантный белый рояль, который станет жемчужиной любого интерьера.
+                 Обладает мощным, насыщенным звуком и превосходной механикой.
+                  Идеально подходит для концертных залов и ценителей прекрасного.
                 </p>
                 <ul class="list-unstyled mb-0">
                 <li class="mb-2"><strong class="text-dark">Цвет:</strong> Белый глянец</li>
@@ -279,7 +321,9 @@
             <div class="col-md-6">
                 <h3 class="fs-3 fw-bold mb-3">1 млн. рублей</h3>
                 <p class="text-secondary mb-4">
-                Роскошный концертный рояль с глубоким, объемным звучанием и идеально отзывчивой механикой. Безупречный выбор для профессиональных пианистов и ценителей классического звука. Отличается элегантным дизайном, кристально чистым звуком и долговечностью сборки.
+                Роскошный концертный рояль с глубоким, объемным звучанием и идеально отзывчивой механикой.
+                 Безупречный выбор для профессиональных пианистов и ценителей классического звука.
+                  Отличается элегантным дизайном, кристально чистым звуком и долговечностью сборки.
                 </p>
                 <ul class="list-unstyled mb-0">
                 <li class="mb-2"><strong class="text-dark">Цвет:</strong> Чёрный глянец</li>
@@ -320,7 +364,9 @@
             <div class="col-md-6">
                 <h3 class="fs-3 fw-bold mb-3">6 390 ₽</h3>
                 <p class="text-secondary mb-4">
-                Компактный цифровой синтезатор для начинающих и опытных музыкантов. Включает в себя 61 клавишу, встроенные тембры и ритмы, а также режим обучения. Идеально подходит для создания музыки дома или в студии.
+                Компактный цифровой синтезатор для начинающих и опытных музыкантов.
+                 Включает в себя 61 клавишу, встроенные тембры и ритмы, а также режим обучения.
+                  Идеально подходит для создания музыки дома или в студии.
                 </p>
                 <ul class="list-unstyled mb-0">
                 <li class="mb-2"><strong class="text-dark">Цвет:</strong> Оранжевый</li>
@@ -343,7 +389,137 @@
     </div>
     </div>
 
+    <div class="modal fade" id="synth2" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content rounded-4">
+                <div class="modal-header">
+                     <h5 class="modal-title fs-4 fw-bold">Yamaha MODX6</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body p-4">
+                    <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <img src="images/synth2.webp" class="img-fluid rounded-3 shadow-sm w-100" style="max-height: 350px; object-fit: contain;" alt="Синтезатор оранжевый">
+                    </div>
+
+                    <div class="col-md-6">
+                        <h3 class="fs-3 fw-bold mb-3">20 000 ₽</h3>
+                        <p class="text-secondary mb-4">
+                        Профессиональный цифровой синтезатор с 61 клавишей и расширенными возможностями звукорежиссуры. Оснащён большим сенсорным экраном, качественной механикой и богатой библиотекой тембров — от классических фортепиано до современных электронных звуков. Подходит для сцены, студии и обучения. Компактный корпус делает инструмент удобным для транспортировки.
+                        </p>
+                        <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><strong class="text-dark">Цвет:</strong> Чёрный</li>
+                        <li class="mb-2"><strong class="text-dark">Клавиши:</strong> 61</li>
+                        <li class="mb-2"><strong class="text-dark">Питание:</strong> От сети или батареек</li>
+                        </ul>
+                    </div>
+                    </div>
+                </div>
+
+                 <div class="modal-footer bg-light rounded-bottom-4">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Закрыть</button>
+                    <button type="button" class="btn btn-primary px-4">Добавить в корзину</button>
+                    <button class="btn btn-primary mt-2" id="open-order-dialog" data-product="Yamaha MODX6">
+                    Заказать
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="synth3" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content rounded-4">
+                <div class="modal-header">
+                     <h5 class="modal-title fs-4 fw-bold">Yamaha PSR-E373</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body p-4">
+                    <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <img src="images/synth3.webp" class="img-fluid rounded-3 shadow-sm w-100" style="max-height: 350px; object-fit: contain;" alt="Синтезатор оранжевый">
+                    </div>
+
+                    <div class="col-md-6">
+                        <h3 class="fs-3 fw-bold mb-3">21 000 ₽</h3>
+                        <p class="text-secondary mb-4">
+                        Портативный цифровой синтезатор с 61 динамической клавишей.
+                        Оснащён новым генератором звука, который обеспечивает чистое и детализированное звучание 622 тембров,
+                         включая реалистичные звуки струнных и духовых инструментов. Поддерживает функцию автоаккомпанемента на 205 стилей,
+                          режим обучения и подключение к компьютеру через USB. Отличный выбор для начинающих музыкантов и тех,
+                           кто хочет расширить свои навыки.
+                        </p>
+                        <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><strong class="text-dark">Цвет:</strong> Чёрный</li>
+                        <li class="mb-2"><strong class="text-dark">Клавиши:</strong> 61</li>
+                        <li class="mb-2"><strong class="text-dark">Питание:</strong> От сети или батареек</li>
+                        </ul>
+                    </div>
+                    </div>
+                </div>
+
+                 <div class="modal-footer bg-light rounded-bottom-4">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Закрыть</button>
+                    <button type="button" class="btn btn-primary px-4">Добавить в корзину</button>
+                    <button class="btn btn-primary mt-2" id="open-order-dialog" data-product="Yamaha PSR-E373">
+                    Заказать
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="synth4" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content rounded-4">
+                <div class="modal-header">
+                     <h5 class="modal-title fs-4 fw-bold">Casio CTK-691</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body p-4">
+                    <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <img src="images/synth4.webp" class="img-fluid rounded-3 shadow-sm w-100" style="max-height: 350px; object-fit: contain;" alt="Синтезатор оранжевый">
+                    </div>
+
+                    <div class="col-md-6">
+                        <h3 class="fs-3 fw-bold mb-3">30 000 ₽</h3>
+                        <p class="text-secondary mb-4">
+                            Портативный цифровой синтезатор с 61 полноразмерной чувствительной к нажатию клавиатурой.
+                             Оснащён богатой библиотекой из 566 предустановленных тембров, включая реалистичные звуки фортепиано, органа и ударных.
+                              Поддерживает 140 ритмов, функцию автоаккомпанемента и режим микшера для управления каждым MIDI-каналом.
+                               Отличный выбор для обучения, домашнего музицирования и создания собственных аранжировок.
+                        </p>
+                        <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><strong class="text-dark">Цвет:</strong> Белый</li>
+                        <li class="mb-2"><strong class="text-dark">Клавиши:</strong> 61</li>
+                        <li class="mb-2"><strong class="text-dark">Питание:</strong> От сети или батареек</li>
+                        </ul>
+                    </div>
+                    </div>
+                </div>
+
+                 <div class="modal-footer bg-light rounded-bottom-4">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Закрыть</button>
+                    <button type="button" class="btn btn-primary px-4">Добавить в корзину</button>
+                    <button class="btn btn-primary mt-2" id="open-order-dialog" data-product="Casio CTK-691">
+                    Заказать
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
     <!--ЗАЯВКА-->
+    <!--ЗАЯВКА-->
+    <!--ЗАЯВКА-->
+
     <dialog class="order-dialog" id="order-dialog">
     <h2 id="order-dialog-title" class="mb-3">Оформление заявки</h2>
     
